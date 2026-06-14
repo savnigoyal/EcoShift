@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | EcoShift</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-[#030705] text-white">
+  <div class="ambient-bg">
+    <span class="glow-blob blob-green"></span>
+    <span class="glow-blob blob-cyan"></span>
+  </div>
+
+  <header class="site-header fixed left-0 right-0 top-0 z-30">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
+      <a href="index.html" class="brand-mark" aria-label="EcoShift home">
+        <span class="brand-orb"></span>
+        <span>EcoShift</span>
+      </a>
+      <div class="flex items-center gap-2 text-sm text-white/70">
+        <a class="nav-link hidden sm:inline-flex" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10 flex min-h-screen items-center justify-center px-5 py-28">
+    <section class="glass-card login-card fade-in-up w-full max-w-md p-7 sm:p-9">
+      <div class="mb-8 text-center">
+        <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-300/30 bg-emerald-300/10 shadow-[0_0_35px_rgba(34,197,94,0.32)]">
+          <span class="brand-orb scale-125"></span>
+        </div>
+        <h1 class="text-3xl font-black tracking-tight">Welcome back</h1>
+        <p class="mt-2 text-sm text-white/55">Sign in to open your climate intelligence cockpit.</p>
+      </div>
+
+      <form class="space-y-5" data-login-form>
+        <div id="loginStatus" class="form-feedback" role="status" aria-live="polite"></div>
+        <label class="field-group" for="loginEmail">
+          <span>Email</span>
+          <input id="loginEmail" name="email" type="email" placeholder="you@ecosystem.com" autocomplete="email" required>
+        </label>
+
+        <label class="field-group" for="loginPassword">
+          <span>Password</span>
+          <input id="loginPassword" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+        </label>
+
+        <button type="submit" class="primary-cta w-full justify-center">
+          Login
+          <span class="cta-arrow">-></span>
+        </button>
+      </form>
+
+      <p class="mt-4 text-center text-sm text-white/60">Don't have an account? <a href="signup.html" class="text-emerald-300 underline">Sign up</a></p>
+
+      <div class="my-6 flex items-center gap-4 text-xs uppercase tracking-[0.24em] text-white/35">
+        <span class="h-px flex-1 bg-white/10"></span>
+        or
+        <span class="h-px flex-1 bg-white/10"></span>
+      </div>
+
+      <button class="google-btn" type="button">
+        <span class="google-dot">G</span>
+        Continue with Google
+      </button>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoShift | Shift Today. Save Tomorrow.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-[#030705] text-white overflow-x-hidden">
+  <div class="ambient-bg">
+    <span class="glow-blob blob-green"></span>
+    <span class="glow-blob blob-cyan"></span>
+    <span class="glow-blob blob-lime"></span>
+  </div>
+
+  <canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header fixed left-0 right-0 top-0 z-30">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
+      <a href="index.html" class="brand-mark" aria-label="EcoShift home">
+        <span class="brand-orb"></span>
+        <span>EcoShift</span>
+      </a>
+      <div class="hidden items-center gap-3 text-sm text-white/70 sm:flex">
+        <a class="nav-link" href="login.html">Login</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10 flex min-h-[calc(100vh-5.5rem)] items-center justify-center px-5 pb-12 pt-28 sm:pb-16">
+    <section class="landing-hero mx-auto max-w-4xl text-center fade-in-up">
+      <div class="earth-wrap mx-auto mb-6" aria-hidden="true">
+        <div class="earth-core">
+          <div class="earth-shine"></div>
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+        </div>
+      </div>
+
+      <p class="mb-4 text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200/80">
+        AI climate intelligence
+      </p>
+      <h1 class="text-6xl font-black tracking-tight text-white sm:text-7xl lg:text-8xl">
+        Eco<span class="text-gradient">Shift</span>
+      </h1>
+      <p class="mx-auto mt-5 max-w-2xl text-xl font-medium text-white/72 sm:text-2xl">
+        Shift Today. Save Tomorrow.
+      </p>
+      <p class="mx-auto mt-4 max-w-2xl text-base leading-8 text-white/55 sm:text-lg">
+        Explore your carbon habits, preview possible futures, and choose the cleaner path with a dashboard built for action.
+      </p>
+
+      <div class="mt-8 flex justify-center">
+        <button class="primary-cta" data-navigate="login.html">
+          Get Started
+          <span class="cta-arrow">-></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

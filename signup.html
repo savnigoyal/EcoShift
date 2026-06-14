@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | EcoShift</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-[#030705] text-white">
+  <div class="ambient-bg">
+    <span class="glow-blob blob-green"></span>
+    <span class="glow-blob blob-cyan"></span>
+  </div>
+
+  <header class="site-header fixed left-0 right-0 top-0 z-30">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
+      <a href="index.html" class="brand-mark" aria-label="EcoShift home">
+        <span class="brand-orb"></span>
+        <span>EcoShift</span>
+      </a>
+      <div class="flex items-center gap-2 text-sm text-white/70">
+        <a class="nav-link hidden sm:inline-flex" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10 flex min-h-screen items-center justify-center px-5 py-28">
+    <section class="glass-card login-card fade-in-up w-full max-w-md p-7 sm:p-9">
+      <div class="mb-8 text-center">
+        <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-300/30 bg-emerald-300/10 shadow-[0_0_35px_rgba(34,197,94,0.32)]">
+          <span class="brand-orb scale-125"></span>
+        </div>
+        <h1 class="text-3xl font-black tracking-tight">Create your account</h1>
+        <p class="mt-2 text-sm text-white/55">Join EcoShift to track and reduce your carbon footprint.</p>
+      </div>
+
+      <form class="space-y-5" data-signup-form>
+        <div id="signupStatus" class="form-feedback" role="status" aria-live="polite"></div>
+        <label class="field-group" for="signupEmail">
+          <span>Email</span>
+          <input id="signupEmail" name="email" type="email" placeholder="you@ecosystem.com" autocomplete="email" required>
+        </label>
+
+        <label class="field-group" for="signupPassword">
+          <span>Password</span>
+          <input id="signupPassword" name="password" type="password" placeholder="Create a password" autocomplete="new-password" required>
+        </label>
+
+        <label class="field-group" for="signupConfirmPassword">
+          <span>Confirm Password</span>
+          <input id="signupConfirmPassword" name="confirmPassword" type="password" placeholder="Confirm password" autocomplete="new-password" required>
+        </label>
+
+        <button type="submit" class="primary-cta w-full justify-center">
+          Create account
+          <span class="cta-arrow">-></span>
+        </button>
+      </form>
+
+      <p class="mt-4 text-center text-sm text-white/60">Already have an account? <a href="login.html" class="text-emerald-300 underline">Log in</a></p>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

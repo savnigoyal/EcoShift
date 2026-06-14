@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carbon Time Machine | EcoShift</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="time-machine-body min-h-screen bg-[#060b0d] text-white">
+  <div class="projection-bg" aria-hidden="true">
+    <span class="projection-glow glow-left"></span>
+    <span class="projection-glow glow-right"></span>
+    <span class="projection-noise"></span>
+  </div>
+
+  <main class="projection-page relative z-10 mx-auto flex min-h-screen max-w-3xl flex-col items-center px-5 py-10 sm:px-8">
+    <section class="w-full text-center">
+      <h1 class="projection-title">Carbon Time Machine</h1>
+      <div class="title-underline"></div>
+    </section>
+
+    <section class="holo-stage mt-9 w-full" data-tilt-card>
+      <div class="holo-frame">
+        <div class="holo-frame-copy copy-one"></div>
+        <div class="holo-frame-copy copy-two"></div>
+
+        <div class="holo-screen">
+          <div class="screen-top">
+            <span class="status-pill">System Active</span>
+            <span class="est-year">Est. <span id="year">2050</span></span>
+          </div>
+
+          <div class="hologram">
+            <div class="data-ring ring-one"></div>
+            <div class="data-ring ring-two"></div>
+            <div class="data-ring ring-three"></div>
+            <div class="scan-line"></div>
+
+            <div class="earth-3d" aria-hidden="true">
+              <span class="earth-map map-one"></span>
+              <span class="earth-map map-two"></span>
+              <span class="earth-map map-three"></span>
+              <span class="earth-grid"></span>
+              <span class="earth-shadow"></span>
+            </div>
+          </div>
+
+          <div class="probability-row">
+            <div>
+              <p>Probability Matrix</p>
+              <div class="matrix-bar">
+                <span class="matrix-fill"></span>
+              </div>
+            </div>
+            <strong id="probabilityValue" aria-live="polite" aria-atomic="true">94.2%</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projection-copy mt-9 text-center">
+      <h2 id="projectionHeadline">See where your lifestyle leads Earth in 2050.</h2>
+      <p id="projectionText">
+        Our simulation combines your saved daily habits with the selected future year to estimate a relative environmental risk score.
+      </p>
+    </section>
+
+    <section class="projection-legend mt-6 max-w-2xl rounded-3xl border border-white/10 bg-white/5 p-5 text-left text-sm text-white/80 shadow-[0_0_30px_rgba(0,0,0,0.25)]">
+      <h3 class="text-base font-semibold text-white">How projection works</h3>
+      <ul class="mt-3 space-y-2 list-disc pl-5">
+        <li>Probability shows relative environmental risk, combining habits and future year.</li>
+        <li>Matrix fill width mirrors the percentage value for a quick visual cue.</li>
+        <li>Darkening Earth visuals indicate higher projected risk.</li>
+      </ul>
+    </section>
+
+    <section class="timeline-chip mt-7 w-full max-w-xl">
+      <div class="flex items-center justify-between text-xs font-bold uppercase tracking-[0.22em] text-white/45">
+        <span>2025</span>
+        <span>Timeline</span>
+        <span>2050</span>
+      </div>
+      <input id="slider" type="range" min="2025" max="2050" value="2050" aria-label="Future projection year">
+    </section>
+
+    <div class="projection-dots mt-8">
+      <span class="active" role="button" tabindex="0" aria-label="Projection point 1"></span>
+      <span role="button" tabindex="0" aria-label="Projection point 2"></span>
+      <span role="button" tabindex="0" aria-label="Projection point 3"></span>
+    </div>
+
+    <button class="projection-next mt-8" type="button" data-projection-next aria-label="Show next projection horizon">
+      Show next horizon
+      <span>-></span>
+    </button>
+
+    <a class="skip-projection mt-8" href="dashboard.html">Skip Projection</a>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
